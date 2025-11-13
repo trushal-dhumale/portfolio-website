@@ -8,6 +8,10 @@
     "start": "parcel",
     "build": "parcel build"
   },
+
+
+
+  
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cobiwave/simplefolio"
@@ -20,7 +24,7 @@
   },
   "homepage": "https://github.com/cobiwave/simplefolio#readme",
   "devDependencies": {
-    "@parcel/transformer-sass": "^2.8.2",
+    "@parcel/transformer-sass": "^2.16.1",
     "parcel": "^2.8.2",
     "prettier": "^2.8.1"
   },
